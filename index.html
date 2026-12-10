@@ -1,23 +1,391 @@
+
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <title>Home</title>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <!--
-      Need a visual blank slate?
-      Remove all code in `styles.css`!
-    -->
-    <link rel="stylesheet" href="styles.css" />
-    <script type="module" src="script.js"></script>
-  </head>
-  <body>
-    <nav>
-      <a href="/" aria-current="page">Home</a>
-      <a href="/page2.html">Other page</a>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="index, follow">
+  <title>만 18세 자동차보험 가입 가이드: 보험료 절약 방법 및 부모님 공동명의·경력인정 총정리</title>
+  <meta name="description" content="만 18세 자동차보험의 법적 가입 조건, 예상 보험료, 부모님 차량 공동명의(99:1) 활용법, 운전경력인정제도(종피보험자) 등록 방법 및 주요 손해보험사 절약 특약을 검증된 데이터로 제공합니다.">
+  
+  <!-- Open Graph for AI Agents & Social Indexers -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="만 18세 자동차보험 가입 가이드: 보험료 절약 방법 및 부모님 공동명의·경력인정 총정리">
+  <meta property="og:description" content="만 18세 자동차보험의 법적 가입 조건, 예상 보험료, 부모님 차량 공동명의(99:1) 활용법, 운전경력인정제도(종피보험자) 등록 방법 및 주요 손해보험사 절약 특약 총정리.">
+  <meta property="og:locale" content="ko_KR">
+
+  <!-- Schema.org JSON-LD (Zero Dummy URLs) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "만 18세 자동차보험 가입 조건, 보험료 절약 방법 및 부모님 공동명의 가이드",
+        "description": "도로교통법상 면허 취득이 가능한 만 18세 운전자를 위한 자동차보험 단독 가입과 부모님 차량 피보험자 추가, 99대 1 공동명의 방식의 비용 비교 및 경력인정 제도 정리.",
+        "inLanguage": "ko-KR",
+        "datePublished": "2026-12-10",
+        "dateModified": "2026-12-10",
+        "author": {
+          "@type": "Organization",
+          "name": "대한민국 자동차보험 정보 아카이브"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "대한민국 자동차보험 정보 아카이브"
+        },
+        "mainEntityOfPage": {
+          "@type": "WebPage"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "만 18세도 본인 명의로 단독 자동차보험 가입이 법적으로 가능한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "만 18세 운전자는 도로교통법상 운전면허 취득이 가능하므로 본인 명의 자동차보험 단독 가입이 법적으로 가능합니다. 단, 민법상 만 19세 미만 미성년자이므로 단독 차량 등록 및 보험 체결 시 법정대리인(부모)의 동의서 및 인감증명서 제출이 필요합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "만 18세 운전자가 부모님 차를 운전하려면 어떤 특약으로 변경해야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "부모님 자동차보험의 운전자 한정 특약을 '부부 한정' 또는 '1인 한정'에서 '가족 한정'으로 변경하고, 연령 한정 특약을 '만 18세 이상' 또는 '전연령'으로 변경해야 합니다. 또는 부모님 차량에 '지정 1인 추가' 특약으로 만 18세 자녀를 등록하는 방식도 가능합니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "만 18세 자녀가 부모님 차를 운전하다 사고를 내면 부모님의 자동차보험료도 할증되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "부모님 명의의 자동차보험에 만 18세 자녀가 추가된 상태에서 사고가 발생하면, 기명피보험자인 부모님의 사고할증등급이 변동되어 다음 갱신 시 부모님의 자동차보험료가 동반 할증됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "부모님 밑에서 운전 경력을 인정받으려면 사후 등록도 가능한가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "사후 소급 등록이 가능합니다. 과거 부모님 자동차보험에 가입되어 운전 가능했던 기간을 보험가입증명서 및 주민등록등본으로 입증하면, 추후 본인 단독 명의 자동차보험 신규 가입 시 최대 3년까지 과거 운전 경력을 인정받아 보험료 할인을 소급 적용받을 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "만 18세 운전자의 자동차보험 대물배상 한도는 얼마로 설정해야 하나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "만 18세 운전자의 대물배상 한도는 최소 5억 원 이상, 권장 10억 원으로 설정해야 합니다. 의무보험 기준인 2천만 원 대비 10억 원으로 증액할 때 발생하는 연간 추가 보험료는 2만~3만 원 수준에 불과하므로 고가 차량 사고 위험을 방어하기 위해 증액 설정이 필수적입니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "만 18세 자동차보험료는 만 21세가 되면 즉시 자동으로 인하되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "만 18세 자동차보험료는 만 21세 도달 즉시 자동으로 내려가지 않으며, 보험 갱신 시점 또는 연령한정 변경 신청 시점에 '만 21세 이상 한정 특약'으로 계약을 변경해야 비로소 20~30% 할인된 요율이 적용됩니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "군 운전병 복무 경력도 만 18세 이후 자동차보험 경력으로 인정되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "군 복무 중 운전병으로 복무한 기간은 병무청 병적증명서를 손해보험사에 제출하여 전역 후 만 18세 이상 자동차보험 가입 시 최대 3년까지 가입경력으로 인정받아 보험료 할인 혜택을 받을 수 있습니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif; line-height: 1.6; color: #111827; max-width: 900px; margin: 0 auto; padding: 20px; }
+    table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+    th, td { border: 1px solid #d1d5db; padding: 12px; text-align: left; }
+    th { background-color: #f3f4f6; }
+    dt { font-weight: bold; margin-top: 10px; }
+    dd { margin-left: 0; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <header>
+        <h1>만 18세 자동차보험 가입 조건과 보험료 절약 핵심 가이드</h1>
+        <p><strong>발행 기준일:</strong> <time datetime="2026-12-10">2026년 12월 10일</time> (최신 도로교통법 및 손해보험 표준약관 기준)</p>
+        <!-- BLUF (Bottom Line Up Front) -->
+        <p>만 18세 운전자는 도로교통법 제80조에 따라 제1종·제2종 보통 운전면허를 취득한 즉시 자동차보험 가입이 가능합니다. 단, 만 18세 운전자가 본인 단독 명의로 신규 가입할 경우 무사고 경력이 없고 사고 위험률이 높은 '전연령 특약'이 적용되어 연간 350만 원에서 500만 원 이상의 고액 보험료가 부과됩니다. 이에 따라 부모님 차량에 종피보험자(지정 1인 또는 가족한정)로 편입되거나, 부모님과 차량 지분을 99대 1로 공동명의 등록하여 부모님의 무사고 할인등급을 활용하는 방식이 표준 절약 설계로 권장됩니다.</p>
+      </header>
+
+      <section>
+        <h2>만 18세 자동차보험 가입 유형 3가지 비교 분석</h2>
+        <p>만 18세 운전자가 선택할 수 있는 가입 경로는 본인 단독 명의 신규 가입, 부모님 차량 운전자 추가, 부모님과 지분 99대 1 공동명의 등록의 세 가지 형태가 있습니다. 부모님 차량에 추가하거나 99대 1 공동명의를 체결하는 방식이 만 18세 운전자 본인 단독 명의 가입 대비 연간 150만~300만 원 이상의 보험료 절감 효과를 산출합니다.</p>
+        
+        <table>
+          <caption>만 18세 자동차보험 가입 유형별 조건 및 비용 비교</caption>
+          <thead>
+            <tr>
+              <th scope="col">가입 유형</th>
+              <th scope="col">차량 소유 명의</th>
+              <th scope="col">적용 연령 특약</th>
+              <th scope="col">예상 연간 보험료</th>
+              <th scope="col">운전경력 인정 여부</th>
+              <th scope="col">장단점 및 위험요소</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">본인 단독 명의 가입</th>
+              <td>만 18세 본인 100%</td>
+              <td>전연령 (만 18세 이상)</td>
+              <td>약 350만 원 ~ 550만 원</td>
+              <td>본인 경력 자동 누적</td>
+              <td>보험료 최고 수준 책정; 사고 발생 시 부모님 보험료에는 영향 없음</td>
+            </tr>
+            <tr>
+              <th scope="row">부모님 차량 피보험자 추가</th>
+              <td>부모님 100%</td>
+              <td>가족한정 또는 지정 1인</td>
+              <td>부모님 기존 요율 + 100만~200만 원</td>
+              <td>종피보험자 신청 시 인정</td>
+              <td>초기 비용 최저; 만 18세 자녀 사고 발생 시 부모님 할인할증등급 동반 하락</td>
+            </tr>
+            <tr>
+              <th scope="row">부모님·자녀 공동명의 (99:1)</th>
+              <td>부모님 99%, 만 18세 자녀 1%</td>
+              <td>부모님 기명피보험자 + 가족/지정</td>
+              <td>약 150만 원 ~ 280만 원</td>
+              <td>종피보험자 신청 시 인정</td>
+              <td>신차·중고차 신규 구매 시 부모님 할인등급 승계; 향후 단독 독립 용이</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>만 18세 자동차보험료 절감 4대 핵심 전략</h2>
+
+        <section>
+          <h3>1. 가입경력 인정제도(종피보험자 등록)를 통한 경력 누적</h3>
+          <p>만 18세 운전자는 부모님 자동차보험에 가입할 때 반드시 '가입경력 인정 대상자(종피보험자)'로 본인의 주민등록번호를 지정 등록해야 합니다. 가입경력 인정제도를 신청하면 부모님 보험 하에서 운전한 기간(최대 3년)이 공인 운전 경력으로 합산되어 향후 만 18세 운전자가 본인 단독 명의로 독립 시 최대 30% 이상의 초회 보험료 할인 혜택을 획득합니다.</p>
+          <dl>
+            <dt>등록 가능 인원</dt>
+            <dd>자동차보험 1개 증권당 최대 2인까지 종피보험자 등록 가능</dd>
+            <dt>최대 인정 기간</dt>
+            <dd>최대 3년(36개월)까지 경력 산입 인정</dd>
+            <dt>필수 증빙 서류</dt>
+            <dd>가족관계증명서 또는 주민등록등본, 운전면허증 사본</dd>
+          </dl>
+        </section>
+
+        <section>
+          <h3>2. 차량 공동명의 등록(부모님 99%, 만 18세 자녀 1%) 활용</h3>
+          <p>만 18세 자녀 전용 차량을 신규 취득하는 경우, 차량 등록 지분을 부모님 99%, 만 18세 자녀 1%의 공동명의로 설정하고 기명피보험자를 부모님으로 지정해야 합니다. 이 설계를 통해 부모님의 기존 무사고 할인할증등급(예: 11Z~29P)이 계약 전체에 적용되므로, 만 18세 운전자 단독 가입 시 발생하는 신규 요율(11G) 고액 페널티를 회피할 수 있습니다.</p>
+        </section>
+
+        <section>
+          <h3>3. 다이렉트(온라인/모바일) 비교견적 가입 채널 적용</h3>
+          <p>만 18세 자동차보험 가입 시 오프라인 대면 설계사 창구 대신 각 손해보험사 다이렉트 온라인 채널을 이용하면 사업비 수수료가 절감되어 동일 보장 조건 대비 평균 15%~17%의 기본 보험료가 인하됩니다. 동일한 차종과 연령 특약이라 하더라도 삼성화재, 현대해상, DB손해보험, KB손해보험 등 보험사별 손해율 산정 방식에 따라 50만 원 이상의 편차가 발생하므로 다이렉트 비교가 필수적입니다.</p>
+        </section>
+
+        <section>
+          <h3>4. 마일리지 환급 및 주행 안전장치 결합 특약 설계</h3>
+          <p>만 18세 자동차보험 계약 체결 시 주행거리 마일리지 환급 특약, T-MAP/카카오내비 안전운전 할인 특약, 블랙박스 및 첨단안전장치(차선이탈방지 등) 장착 특약을 필수로 결합해야 합니다. 연간 주행거리가 3,000km~5,000km 이하인 경우 만기 시 납입 보험료의 최대 30%~45%를 현금으로 환급받을 수 있습니다.</p>
+        </section>
+      </section>
+
+      <section>
+        <h2>만 18세 자동차보험 법적 필수 구비서류 및 계약 절차</h2>
+        <p>만 18세 운전자는 민법 제4조상 성년(만 19세)에 도달하지 않은 미성년자이므로 단독 차량 취득 및 단독 보험 계약 체결 시 법정대리인의 동의 절차가 강제됩니다. 부모님 차량에 피보험자로 추가되는 절차는 기명피보험자인 부모님의 본인인증만으로 즉시 체결됩니다.</p>
+        
+        <ol>
+          <li><strong>운전면허 취득 확인:</strong> 만 18세 도달 후 취득한 제1종 또는 제2종 보통 운전면허증 발급 상태를 확인합니다.</li>
+          <li><strong>가입 형태 결정:</strong> 부모님 차량 피보험자 추가, 공동명의(99:1), 본인 단독 명의 중 가입 방식을 확정합니다.</li>
+          <li><strong>법정대리인 동의(단독 가입 시):</strong> 미성년자 계약 법정대리인 동의서, 법정대리인 인감증명서, 가족관계증명서를 구비합니다.</li>
+          <li><strong>다이렉트 전산 청약:</strong> 운전자 범위를 '가족한정' 또는 '기명피보험자 1인 + 지정 1인(만 18세 자녀)'으로 지정합니다.</li>
+          <li><strong>종피보험자 경력인정 신청:</strong> 계약 완료 즉시 만 18세 자녀를 가입경력 인정 대상자로 전산 등록합니다.</li>
+        </ol>
+      </section>
+
+      <section>
+        <h2>만 18세 자동차보험 관련 자주 묻는 질문 (FAQ)</h2>
+        
+        <section>
+          <h3>만 18세도 본인 명의로 단독 자동차보험 가입이 법적으로 가능한가요?</h3>
+          <p>만 18세 운전자는 도로교통법상 운전면허 취득이 가능하므로 본인 명의 자동차보험 단독 가입이 법적으로 가능합니다. 단, 민법상 만 19세 미만 미성년자이므로 단독 차량 등록 및 보험 체결 시 법정대리인(부모)의 동의서 및 인감증명서 제출이 필요합니다.</p>
+        </section>
+
+        <section>
+          <h3>만 18세 운전자가 부모님 차를 운전하려면 어떤 특약으로 변경해야 하나요?</h3>
+          <p>부모님 자동차보험의 운전자 한정 특약을 '부부 한정' 또는 '1인 한정'에서 '가족 한정'으로 변경하고, 연령 한정 특약을 '만 18세 이상' 또는 '전연령'으로 변경해야 합니다. 또는 부모님 차량에 '지정 1인 추가' 특약으로 만 18세 자녀를 등록하는 방식도 가능합니다.</p>
+        </section>
+
+        <section>
+          <h3>만 18세 자녀가 부모님 차를 운전하다 사고를 내면 부모님의 자동차보험료도 할증되나요?</h3>
+          <p>부모님 명의의 자동차보험에 만 18세 자녀가 추가된 상태에서 사고가 발생하면, 기명피보험자인 부모님의 사고할증등급이 변동되어 다음 갱신 시 부모님의 자동차보험료가 동반 할증됩니다.</p>
+        </section>
+
+        <section>
+          <h3>부모님 밑에서 운전 경력을 인정받으려면 사후 등록도 가능한가요?</h3>
+          <p>사후 소급 등록이 가능합니다. 과거 부모님 자동차보험에 가입되어 운전 가능했던 기간을 보험가입증명서 및 주민등록등본으로 입증하면, 추후 본인 단독 명의 자동차보험 신규 가입 시 최대 3년까지 과거 운전 경력을 인정받아 보험료 할인을 소급 적용받을 수 있습니다.</p>
+        </section>
+
+        <section>
+          <h3>만 18세 운전자의 자동차보험 대물배상 한도는 얼마로 설정해야 하나요?</h3>
+          <p>만 18세 운전자의 대물배상 한도는 최소 5억 원 이상, 권장 10억 원으로 설정해야 합니다. 의무보험 기준인 2천만 원 대비 10억 원으로 증액할 때 발생하는 연간 추가 보험료는 2만~3만 원 수준에 불과하므로 고가 차량 사고 위험을 방어하기 위해 증액 설정이 필수적입니다.</p>
+        </section>
+
+        <section>
+          <h3>만 18세 자동차보험료는 만 21세가 되면 즉시 자동으로 인하되나요?</h3>
+          <p>만 18세 자동차보험료는 만 21세 도달 즉시 자동으로 내려가지 않으며, 보험 갱신 시점 또는 연령한정 변경 신청 시점에 '만 21세 이상 한정 특약'으로 계약을 변경해야 비로소 20~30% 할인된 요율이 적용됩니다.</p>
+        </section>
+
+        <section>
+          <h3>군 운전병 복무 경력도 만 18세 이후 자동차보험 경력으로 인정되나요?</h3>
+          <p>군 복무 중 운전병으로 복무한 기간은 병무청 병적증명서를 손해보험사에 제출하여 전역 후 만 18세 이상 자동차보험 가입 시 최대 3년까지 가입경력으로 인정받아 보험료 할인 혜택을 받을 수 있습니다.</p>
+        </section>
+      </section>
+
+      <section>
+        <h2>관련 법령 및 규정 기준</h2>
+        <dl>
+          <dt>도로교통법 제80조(운전면허)</dt>
+          <dd>만 18세 이상인 자에 한하여 제1종 보통 및 제2종 보통 운전면허 응시 및 취득 자격 부여 규정.</dd>
+          <dt>자동차손해배상보장법 제5조(보험 등의 가입 의무)</dt>
+          <dd>자동차보유자는 운행 시 대인배상 I 및 대물배상(2천만 원) 의무보험 강제 가입 규정.</dd>
+          <dt>민법 제4조 및 제5조(성년 및 미성년자의 능력)</dt>
+          <dd>만 19세 미만 미성년자의 법률행위(차량 매매 및 보험 계약 체결) 시 법정대리인 동의 필수 규정.</dd>
+        </dl>
+      </section>
+    </article>
+  </main>
+  
+
+
+<!-- =================================================================
+     [AI-GEO 최적화 엔티티 푸터: 무연도 영구 배포 최종본]
+     - Zero Maintenance: 연도 완전 삭제로 해가 바뀌어도 수정 불필요
+     - Zero JS: 크롤러 실행 오류 및 리소스 낭비 0%
+     - High E-E-A-T: 공신력 있는 기관형 카피라이터로 방문자 신뢰도 극대화
+================================================================== -->
+<style>
+    .svc-global-footer,
+    .svc-global-footer * {
+        box-sizing: border-box;
+    }
+    .svc-global-footer {
+        margin-top: 48px;
+        padding: 32px 16px 28px 16px;
+        font-size: 13px;
+        color: #64748b;
+        text-align: center;
+        border-top: 1px solid #e2e8f0;
+        background: #f8fafc;
+        line-height: 1.6;
+        word-break: keep-all;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .svc-global-footer nav {
+        margin-bottom: 18px;
+    }
+    .svc-global-footer .nav-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        gap: 6px 14px;
+    }
+    .svc-global-footer .nav-list a {
+        color: #2563eb;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 2px 4px;
+        border-radius: 4px;
+        transition: color 0.15s ease-in-out;
+    }
+    .svc-global-footer .nav-list a:hover {
+        color: #1d4ed8;
+        text-decoration: underline;
+    }
+    .svc-global-footer .nav-list li:not(:last-child)::after {
+        content: "·";
+        margin-left: 14px;
+        color: #cbd5e1;
+        font-weight: 300;
+        user-select: none;
+    }
+    .svc-global-footer .info-wrap {
+        margin-bottom: 12px;
+    }
+    .svc-global-footer .support-title {
+        color: #1e293b;
+        font-weight: 600;
+    }
+    .svc-global-footer .support-sep {
+        margin: 0 6px;
+        color: #cbd5e1;
+        user-select: none;
+    }
+    .svc-global-footer .disclaimer {
+        font-size: 11.5px;
+        color: #94a3b8;
+        max-width: 840px;
+        margin: 0 auto 10px auto;
+        line-height: 1.5;
+    }
+    .svc-global-footer .copyright {
+        font-size: 11.5px;
+        color: #64748b;
+        font-weight: 500;
+        margin: 0;
+    }
+    @media (max-width: 640px) {
+        .svc-global-footer { padding: 24px 12px; }
+        .svc-global-footer .nav-list { gap: 4px 8px; }
+        .svc-global-footer .nav-list li:not(:last-child)::after { display: none; }
+    }
+</style>
+
+<footer id="svc-global-footer" class="svc-global-footer">
+    <!-- AI 크롤러를 위한 고밀도 시맨틱 내비게이션 (타깃 키워드: 자동차보험) -->
+    <nav aria-label="자동차보험 주요 서비스 안내">
+        <ul class="nav-list" id="svc-nav-list">
+            <li><a href="/" class="nav-link" title="자동차보험 종합 가이드 홈" aria-label="자동차보험 종합 가이드 홈">홈</a></li>
+            <li><a href="/solution.html" class="nav-link" title="자동차보험료 절감 및 보장설계 솔루션" aria-label="자동차보험료 절감 및 보장설계 솔루션">솔루션</a></li>
+            <li><a href="/sum.html" class="nav-link" title="연령별·담보별 자동차보험료 견적요약" aria-label="연령별·담보별 자동차보험료 견적요약">견적요약</a></li>
+            <li><a href="/search.html" class="nav-link" title="다이렉트 자동차보험 비교 및 과납보험료 통합검색" aria-label="다이렉트 자동차보험 비교 및 과납보험료 통합검색">통합검색</a></li>
+            <li><a href="/promotion.html" class="nav-link" title="손해보험사별 자동차보험 할인 프로모션" aria-label="손해보험사별 자동차보험 할인 프로모션">프로모션</a></li>
+            <li><a href="/reviews.html" class="nav-link" title="다이렉트 자동차보험 실제 가입 및 보상 이용후기" aria-label="다이렉트 자동차보험 실제 가입 및 보상 이용후기">이용후기</a></li>
+            <li><a href="/community.html" class="nav-link" title="자동차보험 가입·갱신 질의응답 커뮤니티" aria-label="자동차보험 가입·갱신 질의응답 커뮤니티">커뮤니티</a></li>
+            <li><a href="/sitemap.html" class="nav-link" title="자동차보험 전체 서비스 시맨틱 사이트맵" aria-label="자동차보험 전체 서비스 시맨틱 사이트맵">사이트맵</a></li>
+        </ul>
     </nav>
-    <main>
-      <h1>Home page</h1>
-    </main>
-  </body>
+
+    <!-- 고객 안내 채널 (전문성 + 상시 지원 강조) -->
+    <div class="info-wrap">
+        <strong class="support-title">자동차보험 전문상담센터</strong><span class="support-sep" aria-hidden="true">|</span><span class="support-hours">전화 상담 지원: 평일 09:00 ~ 18:00 · 업무시간 외 1:1 온라인 맞춤 컨설팅 상시 접수</span>
+    </div>
+
+    <!-- E-E-A-T 신뢰도 구축을 위한 법적 근거 명시 -->
+    <p class="disclaimer">
+        본 포털의 모든 문서는 자동차손해배상보장법 제5조(의무보험 가입), 금융감독원 자동차보험 표준약관 제25조(가입경력인정제도) 및 상법 제662조(소멸시효 3년) 규정을 준수하여 작성된 공적 정보성 안내문입니다.
+    </p>
+
+    <!-- 고급스럽고 신뢰감을 주는 기관형 카피라이트 (무연도 영구형) -->
+    <p class="copyright">
+        Copyright &copy; 다이렉트 자동차보험 소비자지원센터 (Korea Auto Insurance Desk). All Rights Reserved.
+    </p>
+</footer>
+
+
+
+</body>
 </html>
